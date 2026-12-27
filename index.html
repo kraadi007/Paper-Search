@@ -7,204 +7,205 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#e9ecfb;--card:#f7f8ff;--ink:#15132b;--mute:#474c69;--line:#6b7199;--soft:#c9cdea;--pri:#4338ca;--priDeep:#3730a3;--priInk:#ffffff;--mist:#e3e7ff;--hero:#c9d2ff;--mint:#c7f5df;--mintInk:#064e3b;--warn:#b91c1c;
---or:#dbeafe;--orInk:#1e3a8a;--and:#fef3c7;--andInk:#92400e;--not:#fee2e2;--notInk:#991b1b;--mesh:#fde68a;--meshInk:#7c2d12;
---clay:10px 12px 24px rgba(67,72,150,.22),-8px -8px 20px rgba(255,255,255,.9),inset 2px 2px 3px rgba(255,255,255,.9),inset -3px -4px 8px rgba(67,72,150,.12);
---claySm:5px 6px 12px rgba(67,72,150,.25),-4px -4px 10px rgba(255,255,255,.95),inset 1px 1px 2px rgba(255,255,255,.9),inset -2px -3px 5px rgba(67,72,150,.14);
---inset:inset 3px 3px 7px rgba(67,72,150,.18),inset -3px -3px 7px rgba(255,255,255,.95)}
+:root{color-scheme:light;--bg:#e9ecfb;--card:#f7f8ff;--ink:#15132b;--mute:#474c69;--line:#6b7199;--pri:#4338ca;--priDeep:#3730a3;--mist:#e3e7ff;--mint:#c7f5df;--mintInk:#064e3b;--warn:#b91c1c;
+--or:#dbeafe;--orInk:#1e3a8a;--and:#fef3c7;--andInk:#92400e;--mesh:#fde68a;--meshInk:#7c2d12;
+--clay:8px 10px 20px rgba(67,72,150,.2),-6px -6px 16px rgba(255,255,255,.9),inset 2px 2px 3px rgba(255,255,255,.9),inset -3px -4px 8px rgba(67,72,150,.1);
+--claySm:4px 5px 10px rgba(67,72,150,.22),-3px -3px 8px rgba(255,255,255,.95),inset 1px 1px 2px rgba(255,255,255,.9),inset -2px -3px 5px rgba(67,72,150,.12);
+--inset:inset 3px 3px 6px rgba(67,72,150,.16),inset -3px -3px 6px rgba(255,255,255,.95)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
-h1,h2{font-family:Nunito,system-ui,sans-serif;font-weight:900;line-height:1.1;margin:0;letter-spacing:-.01em}
-h1{font-size:clamp(34px,6vw,52px)}
-h2{font-size:22px;display:flex;align-items:center;gap:12px}
-h2 .n{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--pri);color:var(--priInk);font-size:17px;flex:none;box-shadow:var(--claySm)}
-header{max-width:1040px;margin:0 auto;padding:22px 14px 8px}
-header .in{background:var(--hero);border-radius:32px;padding:30px 28px;box-shadow:var(--clay);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
-header p{margin:10px 0 0;max-width:60ch;font-size:17px;font-weight:600}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.pills span{background:var(--card);color:var(--ink);font-weight:800;font-size:13px;border-radius:99px;padding:6px 12px;box-shadow:var(--claySm)}
-.blob{width:120px;height:120px;border-radius:38% 62% 55% 45%/45% 40% 60% 55%;background:var(--pri);box-shadow:var(--clay);display:grid;place-items:center;color:#fff;font-weight:900;font-size:44px}
-main{max-width:1040px;margin:0 auto;padding:14px 14px 40px;display:grid;gap:22px}
-.card{background:var(--card);border-radius:28px;padding:24px;box-shadow:var(--clay)}
-.card>p.lead{margin:8px 0 16px;color:var(--mute);font-size:16px;font-weight:600}
-label{display:block;font-weight:800;font-size:14px;margin:0 0 6px}
-textarea,input,select{font:inherit;font-size:16px;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:11px 14px;width:100%;box-shadow:var(--inset)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2{font-weight:900;line-height:1.15;margin:0}
+h2{font-size:17px;display:flex;align-items:center;gap:8px}
+h2 .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:9px;background:var(--pri);color:#fff;font-size:14px;flex:none}
+.top{max-width:1500px;margin:0 auto;padding:12px 14px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.top h1{font-size:26px}
+.top p{margin:0;color:var(--mute);font-weight:700;font-size:14px}
+.app{max-width:1500px;margin:0 auto;padding:12px 14px 24px;display:grid;gap:14px;grid-template-columns:minmax(0,1fr);grid-template-areas:"b" "s" "p" "r"}
+#builder{grid-area:b}#side{grid-area:s}#ps{grid-area:p}#rs{grid-area:r}
+@media(min-width:980px){
+.app{grid-template-columns:minmax(0,1.45fr) minmax(360px,1fr);grid-template-areas:"b s" "p s" "r s";align-items:start}
+#side{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;align-self:start}
+#ps,#rs{align-self:start}
+.blocks{max-height:44vh;overflow:auto;padding:4px 6px 8px 2px;margin-right:-6px}
+}
+.card{background:var(--card);border-radius:20px;padding:14px 16px;box-shadow:var(--clay)}
+label{display:block;font-weight:800;font-size:13px;margin:0 0 4px}
+textarea,input,select{font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:12px;padding:8px 12px;width:100%;box-shadow:var(--inset)}
+input,select{min-height:44px}
 input::placeholder,textarea::placeholder{color:#5b6080;font-weight:500}
-input,select{min-height:50px}
-select{appearance:none;-webkit-appearance:none;padding-right:40px;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%2315132b' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 14px center}
-.row>div>button{min-height:50px}
-textarea{resize:vertical;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;font-weight:500;line-height:1.55}
+select{appearance:none;-webkit-appearance:none;padding-right:34px;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%2315132b' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center}
+textarea{resize:vertical;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;font-weight:500;line-height:1.5}
 :focus-visible,textarea:focus,input:focus,select:focus{outline:3px solid var(--pri);outline-offset:2px}
-button{font:inherit;font-weight:800;font-size:15px;border:2px solid var(--ink);border-radius:14px;padding:10px 18px;min-height:46px;cursor:pointer;background:#fff;color:var(--ink);box-shadow:var(--claySm);white-space:nowrap;transition:transform .12s,box-shadow .12s}
-button:hover{transform:translateY(-1px)}
-button:active{transform:translateY(1px);box-shadow:var(--inset)}
-button.go{background:var(--pri);color:var(--priInk);border-color:var(--priDeep)}
+button{font:inherit;font-weight:800;font-size:14px;border:2px solid var(--ink);border-radius:12px;padding:6px 14px;min-height:40px;cursor:pointer;background:#fff;color:var(--ink);box-shadow:var(--claySm);white-space:nowrap}
+button:active{box-shadow:var(--inset)}
+button.go{background:var(--pri);color:#fff;border-color:var(--priDeep)}
 button.go:hover{background:var(--priDeep)}
 button.ghost{background:var(--mist)}
 button.danger{background:var(--warn);color:#fff;border-color:#7f1d1d}
-button.sm{min-height:38px;padding:6px 14px;font-size:14px;border-radius:12px}
-button:disabled{opacity:.45;cursor:not-allowed;transform:none}
-.row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
-.grow{flex:1 1 280px}
-.keys{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0;font-size:14px;font-weight:700;color:var(--mute)}
-.keys span{display:inline-flex;align-items:center;gap:6px;background:var(--mist);color:var(--ink);border-radius:12px;padding:5px 10px}
-kbd{font:800 15px ui-monospace,Menlo,monospace;background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:8px;padding:0 7px}
-.prev{margin-top:12px;min-height:28px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}
+button.sm{min-height:34px;padding:4px 11px;font-size:13px;border-radius:10px}
+button.ic{min-height:32px;min-width:32px;padding:0 8px;font-size:13px;border-radius:9px}
+button:disabled{opacity:.45;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end}
+.grow{flex:1 1 260px}
+.row>div>button{min-height:44px}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;font-size:13px;font-weight:700}
+.keys span{display:inline-flex;align-items:center;gap:5px;background:var(--mist);border-radius:10px;padding:3px 8px}
+kbd{font:800 13px ui-monospace,Menlo,monospace;background:#fff;border:2px solid var(--ink);border-radius:6px;padding:0 5px}
+.prev{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.prev:empty{display:none}
 .prev .lbl{color:var(--mute);font-weight:800}
-.prev code{background:var(--mist);border-radius:10px;padding:4px 8px;overflow-wrap:anywhere}
-.blocks{display:grid;gap:12px;margin-top:18px}
-.block{border-radius:22px;padding:14px;background:#fff;box-shadow:var(--claySm)}
-.bhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
-.bhead .t{font-weight:900;font-size:15px;margin-right:auto}
-.joinop{display:flex;justify-content:center;margin:-2px 0}
-.joinop select{width:auto;min-height:40px;padding:4px 38px 4px 16px;background-color:var(--and);font-weight:900;border-radius:99px;color:var(--andInk);border-color:var(--andInk)}
-.groups{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.grp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px;border-radius:16px;background:var(--or);box-shadow:var(--inset)}
-.word{font-size:12px;font-weight:900;letter-spacing:.04em;border-radius:8px;padding:2px 6px}
-.w-or{color:var(--orInk)}.w-and{color:var(--andInk);background:var(--and)}.w-not{color:var(--notInk);background:var(--not)}
-button.chip{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);background:#fff;border-radius:99px;padding:5px 6px 5px 14px;min-height:38px;font-size:15px;font-weight:700;white-space:normal;text-align:left}
-.chip .tg{font:800 11px ui-monospace,Menlo,monospace;border-radius:99px;padding:3px 8px;background:var(--or);color:var(--orInk);white-space:nowrap}
+.prev code{background:var(--mist);border-radius:8px;padding:3px 8px;overflow-wrap:anywhere}
+.blocks{display:grid;gap:6px;margin-top:10px}
+.block{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:start;border-radius:14px;padding:8px;background:#fff;box-shadow:var(--claySm)}
+.bn{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--mist);font-weight:900;font-size:13px;margin-top:3px}
+.bact{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.joinop{display:flex;align-items:center;gap:8px;padding-left:4px}
+.joinop select{width:auto;min-height:30px;padding:2px 30px 2px 12px;font-weight:900;font-size:13px;border-radius:99px;background-color:var(--and);color:var(--andInk);border-color:var(--andInk);background-position:right 10px center;box-shadow:none}
+.joinop::after{content:"";flex:1;border-top:2px dashed #b8bddd}
+.groups{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.grp{display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:4px;border-radius:12px;background:var(--or)}
+.word{font-size:11px;font-weight:900;letter-spacing:.03em;border-radius:6px;padding:1px 5px}
+.w-or{color:var(--orInk)}.w-and{color:var(--andInk);background:var(--and)}
+button.chip{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);background:#fff;border-radius:99px;padding:2px 4px 2px 10px;min-height:30px;font-size:14px;font-weight:700;white-space:normal;text-align:left;box-shadow:none}
+.chip .tg{font:800 10.5px ui-monospace,Menlo,monospace;border-radius:99px;padding:2px 7px;background:var(--or);color:var(--orInk);white-space:nowrap}
 .chip .tg.mesh{background:var(--mesh);color:var(--meshInk)}
 .chip .tg.none{background:#fff;color:var(--mute);border:2px dashed var(--line)}
 .notags .chip .tg{opacity:.45;text-decoration:line-through}
-.empty{color:var(--mute);font-weight:600;font-size:15px;border:2px dashed var(--line);border-radius:20px;padding:16px;text-align:center}
+.empty{color:var(--mute);font-weight:600;font-size:14px;border:2px dashed var(--line);border-radius:14px;padding:10px;text-align:center}
 .empty b{color:var(--ink)}
-.master{margin-top:20px;background:var(--mist);border-radius:22px;padding:16px;box-shadow:var(--inset)}
-.mhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
-.mhead label{margin:0;margin-right:auto;font-size:16px}
-.state{font-size:13px;font-weight:800;color:var(--mute);background:#fff;border-radius:99px;padding:3px 10px}
-.state.manual{color:var(--andInk);background:var(--and)}
-#q{min-height:110px}
-.switch{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;margin:14px 0 0;cursor:pointer}
-.switch input{width:24px;height:24px;margin:0;accent-color:var(--pri);flex:none;box-shadow:none}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
-.dbs{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.dbs label{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px;border:2px solid var(--ink);border-radius:99px;padding:8px 16px;min-height:46px;margin:0;cursor:pointer;background:#fff;box-shadow:var(--claySm)}
-.dbs label:has(input:checked){background:var(--pri);color:#fff;border-color:var(--priDeep)}
-.dbs input{width:20px;height:20px;margin:0;accent-color:#fff;box-shadow:none}
-details{margin-top:14px;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:var(--claySm)}
-summary{cursor:pointer;font-weight:900;min-height:30px}
-details textarea{min-height:64px;margin-bottom:10px}
-details input{margin-bottom:10px}
-details label{margin-top:6px}
-.hint{color:var(--mute);font-size:14px;font-weight:600;margin:6px 0 10px}
+.hint{color:var(--mute);font-size:13px;font-weight:600;margin:6px 0 0}
 .hint a{color:var(--pri);font-weight:800}
-.runbar{position:sticky;bottom:12px;z-index:5;display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:var(--card);border-radius:24px;padding:12px;box-shadow:var(--clay)}
-.runbar #go{flex:1 1 240px;font-size:18px;min-height:56px}
-.runbar #stop{flex:0 0 auto;min-height:56px;padding:0 24px}
-.runbar .info{flex:1 1 100%;font-size:14px;font-weight:700;color:var(--mute)}
-.runbar .info:empty{display:none}
-.prog{display:grid;gap:10px;margin-top:12px}
-.pr{display:grid;grid-template-columns:140px minmax(0,1fr);gap:4px 12px;align-items:center;font-size:15px;font-weight:800}
-.bar{height:14px;background:var(--mist);border-radius:99px;overflow:hidden;box-shadow:var(--inset)}
+.mhead{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 6px}
+.mhead h2{margin-right:auto}
+.state{font-size:12px;font-weight:800;color:var(--mute);background:var(--mist);border-radius:99px;padding:2px 9px}
+.state.manual{color:var(--andInk);background:var(--and)}
+#q{min-height:140px;max-height:38vh}
+.switch{display:flex;align-items:center;gap:8px;font-weight:800;font-size:13.5px;margin:8px 0 0;cursor:pointer}
+.switch input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--pri);flex:none;box-shadow:none}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.run{display:flex;gap:8px;margin-top:12px}
+.run #go{flex:1;font-size:16px;min-height:50px}
+.run #stop{min-height:50px;padding:0 18px}
+.sec{margin-top:12px;padding-top:12px;border-top:2px solid var(--mist)}
+.dbs{display:flex;flex-wrap:wrap;gap:6px}
+.dbs label{display:flex;align-items:center;gap:6px;font-weight:800;font-size:13px;border:2px solid var(--ink);border-radius:99px;padding:4px 11px;min-height:36px;margin:0;cursor:pointer;background:#fff}
+.dbs label:has(input:checked){background:var(--pri);color:#fff;border-color:var(--priDeep)}
+.dbs input{width:16px;height:16px;min-height:0;margin:0;accent-color:#fff;box-shadow:none}
+.lims{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;margin-top:10px}
+details{margin-top:8px;background:#fff;border-radius:12px;padding:6px 12px;box-shadow:var(--claySm)}
+summary{cursor:pointer;font-weight:900;font-size:13.5px;min-height:28px;display:flex;align-items:center}
+details textarea{min-height:56px;margin-bottom:8px}
+details input{margin-bottom:8px}
+#dlbox .dl{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+#dlbox .dl .go{grid-column:1/-1}
+.prog{display:grid;gap:6px;margin-top:8px}
+.pr{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.4fr);gap:10px;align-items:center;font-size:13.5px;font-weight:800}
+.bar{height:10px;background:var(--mist);border-radius:99px;overflow:hidden;box-shadow:var(--inset)}
 .bar i{display:block;height:100%;width:0;background:var(--pri);border-radius:99px;transition:width .3s}
-.pr .t{grid-column:2;color:var(--mute);font-size:13px;font-weight:700}
+.pr .t{color:var(--mute);font-size:12.5px;font-weight:700}
 .err{color:var(--warn)!important}
-.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:14px 0 18px}
-.nums div{background:#fff;border-radius:20px;padding:14px 16px;box-shadow:var(--claySm)}
-.nums div.big{background:var(--pri);color:#fff}
-.nums div.big span{color:#fff}
-.nums b{display:block;font-size:30px;font-weight:900;line-height:1.1}
-.nums span{font-size:13px;font-weight:800;color:var(--mute)}
-.dl{display:flex;flex-wrap:wrap;gap:10px}
-.list{display:grid;gap:12px;margin-top:14px}
-.item{background:#fff;border-radius:20px;padding:14px 16px;box-shadow:var(--claySm)}
-.item a.ttl{font-weight:900;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.rhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.rhead h2{margin-right:auto}
+.stat{font-size:13px;font-weight:800;border-radius:99px;padding:3px 10px;background:var(--mist)}
+.stat.big{background:var(--pri);color:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding:2px}
+.tabs button{flex:none;min-height:36px;font-size:13px;box-shadow:none;background:#fff}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.tabs button .c{font-weight:900;margin-left:6px;border-radius:99px;padding:0 7px;background:var(--mist);color:var(--ink)}
+.tabs button[aria-selected="true"] .c{background:#fff}
+.tabs button.err .c{background:#fee2e2;color:var(--warn)}
+.tabnote{font-size:12.5px;font-weight:700;color:var(--mute);margin:2px 0 0}
+.filt{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:8px;margin-top:8px}
+.list{display:grid;gap:6px;margin-top:8px}
+.item{background:#fff;border-radius:12px;padding:8px 12px;box-shadow:var(--claySm)}
+.item .l1{display:flex;gap:8px;align-items:baseline}
+.item .no{font-size:12px;font-weight:900;color:var(--mute);flex:none;min-width:22px}
+.item a.ttl,.item span.ttl{font-weight:800;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
 .item a.ttl:hover{color:var(--pri);text-decoration:underline}
-.meta{color:var(--mute);font-size:14px;font-weight:600;margin-top:4px;overflow-wrap:anywhere}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.tag{font-size:12px;font-weight:900;border-radius:99px;padding:3px 10px;background:var(--mint);color:var(--mintInk)}
+.meta{color:var(--mute);font-size:12.5px;font-weight:600;margin:2px 0 0 30px;overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0 30px;align-items:center}
+.tag{font-size:11px;font-weight:900;border-radius:99px;padding:1px 8px;background:var(--mint);color:var(--mintInk)}
 .tag.c{background:var(--or);color:var(--orInk)}
-.item details{box-shadow:none;padding:0;margin-top:8px;background:transparent}
-.item summary{font-size:14px;color:var(--pri);min-height:26px}
-.item details p{margin:6px 0 0;font-size:15px}
+.item details{box-shadow:none;padding:0;margin:0;background:transparent;display:inline}
+.item summary{font-size:12px;color:var(--pri);min-height:0;display:inline;margin-left:4px}
+.tags details[open]{flex-basis:100%;display:block;margin:2px 0 0}
+.item details p{margin:4px 0 0;font-size:13.5px}
 .hide{display:none!important}
-.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:700;padding:12px 18px;border-radius:14px;font-size:14px;z-index:9;max-width:90vw;box-shadow:var(--claySm)}
-@media(prefers-reduced-motion:reduce){.bar i,button{transition:none}}
-@media(max-width:640px){header .in{grid-template-columns:1fr;padding:22px 18px}.blob{display:none}.card{padding:16px;border-radius:22px}.pr{grid-template-columns:104px minmax(0,1fr)}.runbar{bottom:8px}.runbar #go{font-size:17px}}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;font-weight:700;padding:10px 16px;border-radius:12px;font-size:14px;z-index:9;max-width:90vw}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+@media(max-width:620px){.pr{grid-template-columns:96px minmax(0,1fr)}.pr .t{grid-column:1/-1}.filt{grid-template-columns:1fr}.lims{grid-template-columns:1fr 1fr}.lims>div:last-child{grid-column:1/-1}.block{grid-template-columns:auto minmax(0,1fr)}.bact{grid-column:1/-1;justify-content:flex-start}}
 </style>
 </head>
 <body>
-<header><div class="in"><div>
-<h1>Paper Search</h1>
-<p>Build one Boolean search, run it in five databases at once, remove duplicates, and download one CSV with a search log for your methods section.</p>
-<div class="pills"><span>PubMed</span><span>OpenAlex</span><span>Semantic Scholar</span><span>Crossref</span><span>Europe PMC</span></div>
-</div><div class="blob" aria-hidden="true">PS</div></div></header>
-<main>
+<div class="top"><h1>Paper Search</h1><p>One Boolean search · PubMed, OpenAlex, Semantic Scholar, Crossref, Europe PMC · deduplicated CSV and search log</p></div>
+<div class="app">
 
 <section class="card" id="builder">
-<h2><span class="n">1</span>Build your search</h2>
-<p class="lead">Type the words for one concept and press Add. Each block joins the master search string below.</p>
-<div class="row">
-<div class="grow"><label for="termIn">Words for this block</label>
+<h2><span class="n">1</span>Add words</h2>
+<div class="row" style="margin-top:8px">
+<div class="grow"><label for="termIn">Words for one block</label>
 <input id="termIn" autocomplete="off" placeholder="antimicrobial resistance, antibiotic resistance, ESBL"></div>
-<div><label for="defTag">Search words in</label>
+<div style="flex:0 1 190px"><label for="defTag">Search words in</label>
 <select id="defTag"><option value="tiab">Title/Abstract [tiab]</option><option value="ti">Title only [ti]</option><option value="mesh">MeSH heading [Mesh]</option><option value="none">All fields (no tag)</option></select></div>
 <div><button class="go" id="addBtn">Add block</button></div>
+<div><button class="ghost hide" id="cancelEdit">Cancel</button></div>
 </div>
-<div class="keys"><span><kbd>,</kbd> comma = OR</span><span><kbd>/</kbd> slash = AND</span><span><kbd>"…"</kbd> keeps a phrase together, even with a comma</span><span><kbd>*</kbd> = any ending</span></div>
+<div class="keys"><span><kbd>,</kbd> OR</span><span><kbd>/</kbd> AND</span><span><kbd>"…"</kbd> keeps a phrase with a comma</span><span><kbd>*</kbd> any ending</span><span>Tap a word: tiab → ti → MeSH → no tag</span></div>
 <div class="prev" id="prev"></div>
-<button class="sm ghost hide" id="cancelEdit" style="margin-top:8px">Cancel editing</button>
-
 <div class="blocks" id="blocks"></div>
-<p class="hint" style="margin-top:10px">Tap a word to change where it is searched: <b>tiab</b> → <b>ti</b> → <b>MeSH</b> → <b>no tag</b>.</p>
+</section>
 
-<label class="switch"><input type="checkbox" id="useTags" checked> Keep field tags ([tiab], [ti], [Mesh]) in the string</label>
-<p class="hint">Turn this off to get plain keywords. Either way, the tags are removed or converted for databases other than PubMed.</p>
-
-<div class="master">
-<div class="mhead"><label for="q">Master search string</label><span class="state" id="qstate">Built from your blocks</span></div>
-<textarea id="q" spellcheck="false" placeholder="Your Boolean string appears here. You can also paste or edit one directly."></textarea>
-<div class="row" style="margin-top:8px">
+<aside class="card" id="side">
+<div class="mhead"><h2><span class="n">2</span>Search string</h2><span class="state" id="qstate">Built from your blocks</span></div>
+<textarea id="q" spellcheck="false" placeholder="Your Boolean string appears here. You can also paste or edit one."></textarea>
+<label class="switch"><input type="checkbox" id="useTags" checked> Keep field tags ([tiab], [ti], [Mesh])</label>
+<div class="tools">
 <button class="sm" id="copyQ">Copy</button>
 <button class="sm ghost hide" id="rebuild">Rebuild from blocks</button>
 <button class="sm ghost" id="clearAll">Clear all</button>
 </div>
-</div>
-</section>
-
-<section class="card">
-<h2><span class="n">2</span>Choose databases and limits</h2>
+<div class="run"><button class="go" id="go">Search</button><button id="stop" class="danger" disabled>Stop</button></div>
+<p class="hint" id="runinfo"></p>
+<div id="dlbox" class="sec hide"><label>Downloads</label>
+<div class="dl">
+<button class="go" id="dl">Results CSV</button>
+<button id="dlog">Search log CSV</button>
+<button id="dtxt">Log for methods TXT</button>
+<button id="draw" style="grid-column:1/-1">All records before dedup CSV</button>
+</div></div>
+<div class="sec">
+<label>Databases</label>
 <div class="dbs" id="dbs"></div>
-<div class="grid3" style="margin-top:14px">
+<div class="lims">
 <div><label for="from">From year</label><input id="from" type="number" inputmode="numeric" value="2000"></div>
 <div><label for="to">To year</label><input id="to" type="number" inputmode="numeric" value="2026"></div>
-<div><label for="max">Max records per database</label><select id="max"><option>50</option><option>100</option><option selected>200</option><option>500</option><option>1000</option><option>2000</option></select></div>
+<div><label for="max">Max per database</label><select id="max"><option>50</option><option>100</option><option selected>200</option><option>500</option><option>1000</option><option>2000</option></select></div>
 </div>
-<details id="qd"><summary>See or edit the query sent to each database</summary>
-<p class="hint">These follow the master string. If you change one by hand, that version is sent. <button type="button" class="sm" id="reset">Refresh all from master string</button></p>
-<div id="ovr"></div>
+<details id="qd"><summary>Query sent to each database</summary>
+<p class="hint">These follow the search string. Edit one to send your own version. <button type="button" class="sm" id="reset">Refresh all</button></p>
+<div id="ovr" style="margin-top:6px"></div>
 </details>
 <details><summary>API keys (optional, free)</summary>
-<p class="hint">Without a key, OpenAlex returns only its first 200 records and Semantic Scholar often stops with "Too Many Requests". Get free keys here: <a href="https://openalex.org/settings/api-key" target="_blank" rel="noopener">OpenAlex key</a>, <a href="https://www.semanticscholar.org/product/api#api-key-form" target="_blank" rel="noopener">Semantic Scholar key</a>. Keys stay in this browser only.</p>
-<label for="k_openalex">OpenAlex API key</label><input id="k_openalex" autocomplete="off">
+<p class="hint">Without a key, OpenAlex gives only its first 200 records and Semantic Scholar often says "Too Many Requests". Free keys: <a href="https://openalex.org/settings/api-key" target="_blank" rel="noopener">OpenAlex</a>, <a href="https://www.semanticscholar.org/product/api#api-key-form" target="_blank" rel="noopener">Semantic Scholar</a>. Keys stay in this browser.</p>
+<label for="k_openalex" style="margin-top:6px">OpenAlex API key</label><input id="k_openalex" autocomplete="off">
 <label for="k_pubmed">NCBI (PubMed) API key</label><input id="k_pubmed" autocomplete="off">
 <label for="k_s2">Semantic Scholar API key</label><input id="k_s2" autocomplete="off">
 </details>
-</section>
+</div>
+</aside>
 
 <section class="card hide" id="ps"><h2><span class="n">3</span>Searching</h2><div class="prog" id="prog"></div></section>
 
 <section class="card hide" id="rs">
-<h2 id="rh"><span class="n">4</span>Results</h2>
-<div class="nums" id="nums"></div>
-<div class="dl">
-<button class="go" id="dl">Download results (CSV)</button>
-<button id="dlog">Search log (CSV)</button>
-<button id="dtxt">Search log for methods (TXT)</button>
-<button id="draw">All records before dedup (CSV)</button>
-</div>
-<div class="grid3" style="margin-top:16px">
-<div><label for="flt">Filter results</label><input id="flt" placeholder="Title, author or journal"></div>
-<div><label for="srt">Sort by</label><select id="srt"><option value="db">Found in most databases</option><option value="cit">Most cited</option><option value="year">Newest first</option></select></div>
-</div>
+<div class="rhead"><h2><span class="n">4</span>Papers</h2><span id="stats" style="display:flex;flex-wrap:wrap;gap:6px"></span></div>
+<div class="tabs" id="tabs" role="tablist" aria-label="Show papers from"></div>
+<p class="tabnote" id="tabnote"></p>
+<div class="filt"><input id="flt" placeholder="Filter by title, author or journal" aria-label="Filter papers"><select id="srt" aria-label="Sort papers"><option value="db">Found in most databases</option><option value="cit">Most cited</option><option value="year">Newest first</option></select></div>
 <p class="hint" id="shown"></p>
 <div class="list" id="list"></div>
-<button class="ghost hide" id="more" style="margin-top:10px;width:100%">Show more</button>
+<button class="ghost hide" id="more" style="margin-top:8px;width:100%">Show 50 more</button>
 </section>
-
-<div class="runbar"><button class="go" id="go">Search all databases</button><button id="stop" class="danger" disabled>Stop</button><span class="info" id="runinfo"></span></div>
-</main>
+</div>
 <div class="toast hide" id="toast" role="status"></div>
 
 <script>
@@ -700,77 +701,75 @@ const QB = (() => {
   const TAGLBL = { tiab: 'tiab', ti: 'ti', mesh: 'MeSH', none: 'no tag' };
   const store = { get(k) { try { return localStorage.getItem('ps2_' + k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem('ps2_' + k, v); } catch (e) {} } };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const wide = () => window.matchMedia && window.matchMedia('(min-width: 980px)').matches;
   let toastT;
   const toast = m => { const t = $('toast'); t.textContent = m; t.classList.remove('hide'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.add('hide'), 2600); };
 
-  // ---------- builder state ----------
+  // ---------- builder ----------
   let blocks = [], editing = -1, manual = false;
   try { blocks = JSON.parse(store.get('blocks') || '[]'); } catch (e) { blocks = []; }
   manual = store.get('manual') === '1';
   const sv = store.get('useTags'); if (sv != null) $('useTags').checked = sv === '1';
   const dt = store.get('defTag'); if (dt) $('defTag').value = dt;
+  const saveBlocks = () => store.set('blocks', JSON.stringify(blocks));
 
-  function saveBlocks() { store.set('blocks', JSON.stringify(blocks)); }
   function syncMaster(force) {
     if (force) manual = false;
     if (!manual) $('q').value = QB.master(blocks, $('useTags').checked);
-    $('qstate').textContent = manual ? 'Edited by hand: blocks no longer change it' : (blocks.length ? 'Built from your blocks' : 'Add a block, or paste a string');
+    $('qstate').textContent = manual ? 'Edited by hand' : (blocks.length ? 'Built from blocks' : 'Empty');
     $('qstate').classList.toggle('manual', manual);
     $('rebuild').classList.toggle('hide', !manual || !blocks.length);
     store.set('manual', manual ? '1' : '0'); store.set('q', $('q').value);
     fillOverrides(false);
   }
-
-  function groupHTML(g, bi, gi) {
-    return '<span class="grp">' + g.map((t, ti) =>
-      (ti ? '<span class="word w-or">OR</span>' : '') +
-      '<button type="button" class="chip" data-b="' + bi + '" data-g="' + gi + '" data-t="' + ti + '" title="Tap to change the field">' + esc(t.text) +
-      ' <span class="tg ' + (t.tag === 'mesh' ? 'mesh' : t.tag === 'none' ? 'none' : '') + '">' + TAGLBL[t.tag] + '</span></button>').join('') + '</span>';
-  }
+  const groupHTML = (g, bi, gi) => '<span class="grp">' + g.map((t, ti) =>
+    (ti ? '<span class="word w-or">OR</span>' : '') +
+    '<button type="button" class="chip" data-b="' + bi + '" data-g="' + gi + '" data-t="' + ti + '" title="Tap to change the field">' + esc(t.text) +
+    ' <span class="tg ' + (t.tag === 'mesh' ? 'mesh' : t.tag === 'none' ? 'none' : '') + '">' + TAGLBL[t.tag] + '</span></button>').join('') + '</span>';
   function renderBlocks() {
     const el = $('blocks');
     el.classList.toggle('notags', !$('useTags').checked);
-    if (!blocks.length) { el.innerHTML = '<div class="empty">No blocks yet. Example: type <b>antimicrobial resistance, antibiotic resistance</b> and press Add, then <b>transmission, spread</b>.</div>'; return; }
+    if (!blocks.length) { el.innerHTML = '<div class="empty">No blocks yet. Try <b>antimicrobial resistance, antibiotic resistance</b>, press Add, then <b>transmission, spread</b>.</div>'; return; }
     el.innerHTML = blocks.map((b, bi) =>
       (bi ? '<div class="joinop"><select data-op="' + bi + '" aria-label="Join block ' + (bi + 1) + ' with">' +
         ['AND', 'OR', 'NOT'].map(o => '<option' + (b.op === o ? ' selected' : '') + '>' + o + '</option>').join('') + '</select></div>' : '') +
-      '<div class="block"><div class="bhead"><span class="t">Block ' + (bi + 1) + '</span>' +
-      '<button type="button" class="sm ghost" data-act="up" data-b="' + bi + '"' + (bi ? '' : ' disabled') + ' aria-label="Move up">↑</button>' +
-      '<button type="button" class="sm ghost" data-act="down" data-b="' + bi + '"' + (bi < blocks.length - 1 ? '' : ' disabled') + ' aria-label="Move down">↓</button>' +
-      '<button type="button" class="sm" data-act="edit" data-b="' + bi + '">Edit</button>' +
-      '<button type="button" class="sm ghost" data-act="del" data-b="' + bi + '">Remove</button></div>' +
-      '<div class="groups">' + b.groups.map((g, gi) => (gi ? '<span class="word w-and">AND</span>' : '') + groupHTML(g, bi, gi)).join('') + '</div></div>').join('');
+      '<div class="block"><span class="bn">' + (bi + 1) + '</span>' +
+      '<div class="groups">' + b.groups.map((g, gi) => (gi ? '<span class="word w-and">AND</span>' : '') + groupHTML(g, bi, gi)).join('') + '</div>' +
+      '<div class="bact">' +
+      '<button type="button" class="ic ghost" data-act="up" data-b="' + bi + '"' + (bi ? '' : ' disabled') + ' aria-label="Move block up">↑</button>' +
+      '<button type="button" class="ic ghost" data-act="down" data-b="' + bi + '"' + (bi < blocks.length - 1 ? '' : ' disabled') + ' aria-label="Move block down">↓</button>' +
+      '<button type="button" class="ic" data-act="edit" data-b="' + bi + '">Edit</button>' +
+      '<button type="button" class="ic ghost" data-act="del" data-b="' + bi + '" aria-label="Remove block">✕</button></div></div>').join('');
   }
   function preview() {
     const g = QB.parse($('termIn').value, $('defTag').value);
     $('prev').innerHTML = g.length ? '<span class="lbl">Will add:</span> <code>' + esc(QB.block({ groups: g }, $('useTags').checked)) + '</code>' : '';
   }
+  function endEdit() { editing = -1; $('addBtn').textContent = 'Add block'; $('cancelEdit').classList.add('hide'); }
   function addBlock() {
     const groups = QB.parse($('termIn').value, $('defTag').value);
     if (!groups.length) { $('termIn').focus(); toast('Type at least one word first'); return; }
-    if (editing >= 0) { blocks[editing].groups = groups; editing = -1; }
-    else blocks.push({ op: 'AND', groups });
-    $('termIn').value = ''; $('addBtn').textContent = 'Add block'; $('cancelEdit').classList.add('hide');
-    preview(); saveBlocks(); renderBlocks(); syncMaster(manual ? false : true);
+    if (editing >= 0) blocks[editing].groups = groups; else blocks.push({ op: 'AND', groups });
+    $('termIn').value = ''; endEdit();
+    preview(); saveBlocks(); renderBlocks(); syncMaster(!manual);
     if (manual) toast('Block saved. Tap "Rebuild from blocks" to put it in the string.');
+    $('termIn').focus();
   }
   $('addBtn').addEventListener('click', addBlock);
   $('termIn').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); addBlock(); } });
   $('termIn').addEventListener('input', preview);
   $('defTag').addEventListener('change', () => { store.set('defTag', $('defTag').value); preview(); });
-  $('cancelEdit').addEventListener('click', () => { editing = -1; $('termIn').value = ''; $('addBtn').textContent = 'Add block'; $('cancelEdit').classList.add('hide'); preview(); });
+  $('cancelEdit').addEventListener('click', () => { $('termIn').value = ''; endEdit(); preview(); });
   $('useTags').addEventListener('change', () => { store.set('useTags', $('useTags').checked ? '1' : '0'); renderBlocks(); preview(); syncMaster(false); });
-
   $('blocks').addEventListener('click', e => {
     const chip = e.target.closest('.chip');
     if (chip) {
       const t = blocks[+chip.dataset.b].groups[+chip.dataset.g][+chip.dataset.t];
-      t.tag = QB.nextTag(t.tag);
-      saveBlocks(); renderBlocks(); syncMaster(false); return;
+      t.tag = QB.nextTag(t.tag); saveBlocks(); renderBlocks(); syncMaster(false); return;
     }
     const btn = e.target.closest('button[data-act]'); if (!btn) return;
     const i = +btn.dataset.b, act = btn.dataset.act;
-    if (act === 'del') { blocks.splice(i, 1); if (editing === i) editing = -1; }
+    if (act === 'del') { blocks.splice(i, 1); if (editing === i) { endEdit(); $('termIn').value = ''; } }
     if (act === 'up' && i > 0) [blocks[i - 1], blocks[i]] = [blocks[i], blocks[i - 1]];
     if (act === 'down' && i < blocks.length - 1) [blocks[i + 1], blocks[i]] = [blocks[i], blocks[i + 1]];
     if (act === 'edit') {
@@ -785,7 +784,7 @@ const QB = (() => {
   });
   $('q').addEventListener('input', () => { manual = true; syncMaster(false); });
   $('rebuild').addEventListener('click', () => syncMaster(true));
-  $('clearAll').addEventListener('click', () => { blocks = []; editing = -1; saveBlocks(); $('q').value = ''; renderBlocks(); syncMaster(true); });
+  $('clearAll').addEventListener('click', () => { blocks = []; endEdit(); saveBlocks(); $('q').value = ''; renderBlocks(); syncMaster(true); });
   $('copyQ').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText($('q').value); toast('Search string copied'); }
     catch (e) { $('q').select(); toast('Select and copy the string by hand'); }
@@ -805,12 +804,11 @@ const QB = (() => {
   }
   for (const k of ['from', 'to', 'max', 'k_openalex', 'k_pubmed', 'k_s2']) $(k).addEventListener('change', () => store.set(k, $(k).value.trim()));
   $('reset').addEventListener('click', () => fillOverrides(true));
-
   if (manual) $('q').value = store.get('q') || '';
   renderBlocks(); preview(); syncMaster(false);
 
   // ---------- run ----------
-  let ctrl = null, last = null, shownN = 50;
+  let ctrl = null, last = null, shownN = 50, tab = 'all';
   function progRow(id, n, of, log, done) {
     let row = $('p_' + id);
     if (!row) {
@@ -822,8 +820,8 @@ const QB = (() => {
     row.querySelector('i').style.width = (done ? 100 : (of ? Math.min(100, Math.round(100 * n / of)) : 4)) + '%';
     const t = row.querySelector('.t');
     t.classList.toggle('err', !!log.error);
-    t.textContent = log.error ? 'Stopped: ' + log.error + (n ? ' (kept the ' + n + ' records already fetched)' : '')
-      : (done ? n + ' records' + (log.hits != null ? ' of ' + log.hits.toLocaleString('en-IN') + ' hits' : '') : (n ? n + ' records so far…' : 'Searching…'));
+    t.textContent = log.error ? 'Stopped: ' + log.error + (n ? ' (kept ' + n + ' records)' : '')
+      : (done ? n + ' records of ' + (log.hits != null ? log.hits.toLocaleString('en-IN') : '?') + ' hits' : (n ? n + ' records so far…' : 'Searching…'));
   }
   $('go').addEventListener('click', async () => {
     const query = $('q').value.trim();
@@ -837,49 +835,64 @@ const QB = (() => {
     };
     ctrl = new AbortController();
     $('go').disabled = true; $('stop').disabled = false; $('go').textContent = 'Searching…'; $('runinfo').textContent = '';
-    $('prog').innerHTML = ''; $('ps').classList.remove('hide'); $('rs').classList.add('hide');
-    $('ps').scrollIntoView({ behavior: 'smooth', block: 'start' });
-    try { last = await PS.run(cfg, progRow, ctrl.signal); show(last); }
-    finally { $('go').disabled = false; $('stop').disabled = true; $('go').textContent = 'Search all databases'; ctrl = null; }
+    $('prog').innerHTML = ''; $('ps').classList.remove('hide'); $('rs').classList.add('hide'); $('dlbox').classList.add('hide');
+    $('ps').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    try { last = await PS.run(cfg, progRow, ctrl.signal); if (!last.logs.some(x => x.error)) $('ps').classList.add('hide'); show(last); }
+    finally { $('go').disabled = false; $('stop').disabled = true; $('go').textContent = 'Search'; ctrl = null; }
   });
   $('stop').addEventListener('click', () => ctrl && ctrl.abort());
 
   function show(r) {
-    const n = (v, l, big) => '<div' + (big ? ' class="big"' : '') + '><b>' + Number(v).toLocaleString('en-IN') + '</b><span>' + esc(l) + '</span></div>';
-    $('nums').innerHTML = n(r.merged.length, 'unique papers', true) + n(r.all.length, 'records found') + n(r.all.length - r.merged.length, 'duplicates removed') +
-      r.logs.map(x => n(x.retrieved, x.database + (x.error ? ' (stopped)' : ''))).join('');
-    $('rs').classList.remove('hide');
-    $('runinfo').textContent = 'Last search: ' + r.merged.length + ' unique papers. Results are below.';
+    const st = (v, l, big) => '<span class="stat' + (big ? ' big' : '') + '">' + Number(v).toLocaleString('en-IN') + ' ' + esc(l) + '</span>';
+    $('stats').innerHTML = st(r.merged.length, 'unique', true) + st(r.all.length, 'found') + st(r.all.length - r.merged.length, 'duplicates removed');
+    tab = 'all'; renderTabs();
+    $('rs').classList.remove('hide'); $('dlbox').classList.remove('hide');
+    $('runinfo').textContent = 'Done: ' + r.merged.length + ' unique papers from ' + r.all.length + ' records.';
     shownN = 50; list();
-    $('rs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (!wide()) $('rs').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
-  const sorted = () => {
+  function renderTabs() {
+    const r = last, tabs = [['all', 'All papers', r.merged.length, false]];
+    for (const x of r.logs) tabs.push([x.database, x.database, r.merged.filter(m => m.sources.includes(x.database)).length, !!x.error]);
+    tabs.push(['multi', 'In 2+ databases', r.merged.filter(m => m.sources.length > 1).length, false]);
+    $('tabs').innerHTML = tabs.map(([id, l, n, er]) => '<button type="button" role="tab" data-tab="' + esc(id) + '" aria-selected="' + (tab === id) + '"' + (er ? ' class="err"' : '') + '>' + esc(l) + '<span class="c">' + n + '</span></button>').join('');
+    const lg = r.logs.find(x => x.database === tab);
+    $('tabnote').textContent = lg ? lg.database + ': ' + lg.retrieved + ' records fetched of ' + (lg.hits == null ? '?' : lg.hits.toLocaleString('en-IN')) + ' hits' + (lg.error ? '. Stopped: ' + lg.error : '') + '. Papers also found elsewhere are shown once, with all their sources.' : '';
+  }
+  $('tabs').addEventListener('click', e => { const b = e.target.closest('button[data-tab]'); if (!b) return; tab = b.dataset.tab; shownN = 50; renderTabs(); list(); });
+  function current() {
     const f = $('flt').value.trim().toLowerCase();
-    let l = last.merged.slice();
+    let l = last.merged;
+    if (tab === 'multi') l = l.filter(r => r.sources.length > 1);
+    else if (tab !== 'all') l = l.filter(r => r.sources.includes(tab));
     if (f) l = l.filter(r => (r.title + ' ' + r.authors.join(' ') + ' ' + r.journal).toLowerCase().includes(f));
     const cmp = { db: (a, b) => b.sources.length - a.sources.length || (b.citations || 0) - (a.citations || 0), cit: (a, b) => (b.citations || 0) - (a.citations || 0), year: (a, b) => (b.year || 0) - (a.year || 0) }[$('srt').value];
-    return l.sort(cmp);
-  };
+    return l.slice().sort(cmp);
+  }
   function list() {
     if (!last) return;
-    const l = sorted(), box = $('list'); box.textContent = '';
-    for (const r of l.slice(0, shownN)) {
+    const l = current(), box = $('list'); box.textContent = '';
+    l.slice(0, shownN).forEach((r, i) => {
       const it = document.createElement('div'); it.className = 'item';
-      const a = document.createElement('a'); a.className = 'ttl'; a.textContent = r.title || '(no title)';
-      if (/^https:\/\//.test(r.link)) { a.href = r.link; a.target = '_blank'; a.rel = 'noopener'; }
+      const l1 = document.createElement('div'); l1.className = 'l1';
+      const no = document.createElement('span'); no.className = 'no'; no.textContent = i + 1;
+      const ok = /^https:\/\//.test(r.link);
+      const a = document.createElement(ok ? 'a' : 'span'); a.className = 'ttl'; a.textContent = r.title || '(no title)';
+      if (ok) { a.href = r.link; a.target = '_blank'; a.rel = 'noopener'; }
+      l1.append(no, a);
       const m = document.createElement('div'); m.className = 'meta';
       m.textContent = [r.authors.slice(0, 3).join('; ') + (r.authors.length > 3 ? ' et al.' : ''), r.journal, r.year].filter(Boolean).join(' · ');
       const tg = document.createElement('div'); tg.className = 'tags';
       for (const s of r.sources) { const x = document.createElement('span'); x.className = 'tag'; x.textContent = s; tg.appendChild(x); }
-      if (r.citations != null) { const x = document.createElement('span'); x.className = 'tag c'; x.textContent = r.citations + ' citations'; tg.appendChild(x); }
-      it.append(a, m, tg);
+      if (r.citations != null) { const x = document.createElement('span'); x.className = 'tag c'; x.textContent = r.citations + ' cites'; tg.appendChild(x); }
+      it.append(l1, m, tg);
       if (r.abstract) {
         const d = document.createElement('details'), s = document.createElement('summary'), p = document.createElement('p');
-        s.textContent = 'Abstract'; p.textContent = r.abstract; d.append(s, p); it.appendChild(d);
+        s.textContent = 'Abstract'; p.textContent = r.abstract; d.append(s, p); tg.appendChild(d);
       }
       box.appendChild(it);
-    }
-    $('shown').textContent = l.length ? 'Showing ' + Math.min(shownN, l.length) + ' of ' + l.length + '. The CSV has all of them.' : 'No papers match this filter.';
+    });
+    $('shown').textContent = l.length ? 'Showing ' + Math.min(shownN, l.length) + ' of ' + l.length + '. The CSV has every paper.' : 'No papers here.';
     $('more').classList.toggle('hide', l.length <= shownN);
   }
   $('more').addEventListener('click', () => { shownN += 50; list(); });
